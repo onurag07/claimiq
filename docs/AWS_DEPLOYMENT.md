@@ -6,7 +6,7 @@ This document provides step-by-step instructions to deploy **ClaimIQ** to AWS us
 
 ## 1. Architecture & Deployment Options
 
-ClaimIQ is a stateless FastAPI container (`Dockerfile`) that loads policy documents from `data/policies/` at startup and writes audit events to `stdout` (CloudWatch Logs), local JSONL, and optionally S3.
+ClaimIQ is a stateless FastAPI container (`backend/Dockerfile`) that loads policy documents from `backend/data/policies/` at startup and writes audit events to `stdout` (CloudWatch Logs), local JSONL, and optionally S3.
 
 ### Compute Options
 | Option | Best For | Pros | Cons |
@@ -115,7 +115,7 @@ AWS_REGION="$AWS_REGION" ECR_REPO="$ECR_REPO" ./deploy/deploy.sh
 This script:
 1. Creates the ECR repository with `scanOnPush=true` if it does not exist.
 2. Logs Docker into ECR.
-3. Builds `linux/amd64` from `Dockerfile` and pushes `${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/claimiq:latest`.
+3. Builds `linux/amd64` from `backend/Dockerfile` and pushes `${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/claimiq:latest`.
 
 ---
 

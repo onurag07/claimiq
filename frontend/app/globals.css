@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #f6f4ef;
+  --bg-surface: #ffffff;
+  --bg-muted: #ede9df;
+  --bg-elevated: #faf8f4;
+  --ink: #14191f;
+  --ink-muted: #55606e;
+  --border: #d5cfc2;
+  --border-strong: #b6ae9d;
+  --accent: #9a5b13;
+  --accent-soft: #f7efe2;
+  --approve: #166534;
+  --approve-bg: #ecfdf5;
+  --approve-border: #a7f3d0;
+  --reject: #991b1b;
+  --reject-bg: #fef2f2;
+  --reject-border: #fecaca;
+  --refer: #92400e;
+  --refer-bg: #fffbeb;
+  --refer-border: #fde68a;
+}
+
+@theme inline {
+  --color-background: var(--bg-paper);
+  --color-foreground: var(--ink);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-display: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-paper);
+  background-image: radial-gradient(rgba(20, 25, 31, 0.04) 1px, transparent 0);
+  background-size: 20px 20px;
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes ledgerFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-ledger {
+  animation: ledgerFadeIn 220ms ease-out both;
+}

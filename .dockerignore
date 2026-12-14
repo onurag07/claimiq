@@ -1,8 +1,0 @@
-.git
-__pycache__
-.pytest_cache
-audit
-tests
-eval
-docs
-.env

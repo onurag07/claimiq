@@ -1,0 +1,79 @@
+# ==============================================================================
+# ClaimIQ Root .gitignore
+# ==============================================================================
+
+# --- Python & Testing ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# --- Node / Next.js (Root & Frontend) ---
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- Environment & Secrets (Never Commit) ---
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+*.pem
+*.key
+*.crt
+
+# --- Runtime Logs & Local Audit Artifacts ---
+audit/
+*.jsonl
+*.log
+
+# --- OS & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Local-Only AI Agent Orchestration, Rules, Skills, Hooks, Memory & Design ---
+# Keep all agent workspace customizations local and out of git history/remotes.
+.agents/
+.agent/
+_agents/
+_agent/
+.claude/
+.cursor/
+.codex/
+AGENTS.md
+**/AGENTS.md
+GEMINI.md
+**/GEMINI.md
+CLAUDE.md
+**/CLAUDE.md
+DESIGN.md
+.aiignore
+.geminiignore
+.claudeignore
+.cursorignore
+.agentignore

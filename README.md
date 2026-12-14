@@ -2,7 +2,7 @@
 
 Python PoC: deterministic rules engine decides money and rejections, hybrid RAG finds and explains policy clauses,
 a validator blocks ungrounded LLM output, and every decision carries clause-level evidence + an audit record.
-The sample policy in `data/policies/rhp_2026.txt` is **synthetic** (not any real insurer's wording).
+The sample policies in `backend/data/policies/rhp_2026.txt` and `backend/data/policies/shp_2026.txt` are **synthetic** (not any real insurer's wording).
 
 ## Architecture
 ```
@@ -19,6 +19,7 @@ Decisions: `APPROVE` (rules pass + no exclusion found), `REJECT` (deterministic 
 
 ### Option 1: Offline test doubles (no API key or AWS needed)
 ```bash
+cd backend
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements-dev.txt
 python -m pytest                 # offline tests incl. hallucination-blocking tests
@@ -30,8 +31,9 @@ curl -s localhost:8000/policy/ask -H 'x-api-key: dev' -H 'content-type: applicat
 
 ### Option 2: Run locally with Groq API key
 ```bash
+cd backend
 cp .env.example .env
-# Edit .env and set:
+# Edit backend/.env and set:
 #   LLM_BACKEND=groq
 #   EMBED_BACKEND=local
 #   GROQ_API_KEY=gsk_...
@@ -50,6 +52,17 @@ curl -s localhost:8000/policy/ask -H 'x-api-key: dev' -H 'content-type: applicat
   -d '{"policy_id":"SHP-2026","question":"Are robotic surgeries covered?"}'
 ```
 `LLM_BACKEND=mock` and `EMBED_BACKEND=local` are offline test doubles. Real semantic retrieval quality on AWS uses `EMBED_BACKEND=bedrock`.
+
+## Next.js Frontend (Local & AWS Amplify)
+The Next.js App Router UI lives in `frontend/` and proxies requests server-side to the FastAPI backend (`CLAIMIQ_API_URL`, `CLAIMIQ_API_KEY`):
+```bash
+# Terminal 1: backend
+cd backend && API_KEY=dev uvicorn app.api:app --reload
+
+# Terminal 2: frontend
+cd frontend && cp .env.example .env.local && npm install && npm run dev
+```
+Open http://localhost:3000. Root `amplify.yml` configures AWS Amplify Hosting (`appRoot: frontend`); see [docs/AMPLIFY_DEPLOYMENT.md](docs/AMPLIFY_DEPLOYMENT.md).
 
 ## CI/CD & Deploy on AWS
 - **CI/CD pipeline**: [.github/workflows/ci-cd.yml](.github/workflows/ci-cd.yml) runs `pytest`, `eval.run_eval`, and a Docker container smoke check on every push/PR, and deploys to ECR + ECS/EC2 via AWS OIDC when enabled.
@@ -70,12 +83,12 @@ Quick EC2 + ECR deployment summary:
 Scale-up path: ECS Fargate behind an ALB, policies in S3, vectors in RDS Postgres + pgvector (or OpenSearch), async intake via SQS.
 
 ## Files
-`app/rules.py` deterministic rules (each mapped to a clause) · `app/retriever.py` hybrid BM25+dense+RRF ·
-`app/agent.py` LangGraph agent + validator loop · `app/validator.py` grounding gates · `app/guardrails.py` PII/injection ·
-`app/audit.py` stdout/JSONL/S3 audit · `eval/` golden set + harness · `tests/` · `deploy/` ECR/EC2/IAM.
+`backend/app/rules.py` deterministic rules (each mapped to a clause) · `backend/app/retriever.py` hybrid BM25+dense+RRF ·
+`backend/app/agent.py` LangGraph agent + validator loop · `backend/app/validator.py` grounding gates · `backend/app/guardrails.py` PII/injection ·
+`backend/app/audit.py` stdout/JSONL/S3 audit · `backend/eval/` golden set + harness · `backend/tests/` · `frontend/` Next.js App Router UI · `deploy/` ECR/EC2/IAM.
 
 ## Production hardening checklist (not in the PoC)
 Presidio for PII, Textract/OCR for bills and discharge summaries, reranker (cross-encoder) after RRF, Bedrock Guardrails
 contextual-grounding check as an extra layer, rate limiting, per-tenant auth (JWT/OAuth2), pgvector persistence instead of
 re-embedding at startup, long-clause sub-splitting, policy version effective-date filtering, human-review UI.
-Convert real PDFs with `pdftotext -layout` (poppler-utils), then adapt the regexes in `app/ingest.py`.
+Convert real PDFs with `pdftotext -layout` (poppler-utils), then adapt the regexes in `backend/app/ingest.py`.
