@@ -1,0 +1,76 @@
+#POLICY: SHP-2026
+#VERSION: 1.0
+#PAGE 1
+SECTION 1: Definitions
+1.1 Hospital
+A Hospital means a registered medical institution with at least 15 in-patient beds in metro cities or 10 beds elsewhere, round-the-clock nursing staff, and a fully equipped operation theatre.
+1.2 Pre-Existing Disease
+Pre-Existing Disease means any condition, ailment, injury or disease diagnosed by a physician or for which medical advice or treatment was recommended or received within 48 months prior to the first policy start date.
+1.3 Day Care Procedure
+Day Care Procedure means a medical or surgical procedure listed in the policy schedule that requires less than 24 hours of hospitalisation due to technological advancement.
+1.4 Modern Treatment
+Modern Treatment means advanced procedures such as robotic surgery, uterine artery embolisation, balloon sinuplasty, and oral chemotherapy approved under applicable clinical guidelines.
+#PAGE 2
+SECTION 2: Coverage
+2.1 In-patient Hospitalisation
+We cover medically necessary in-patient hospitalisation exceeding 24 hours, including room rent, nursing, ICU charges, surgeon fees, anaesthetist fees, medicines, and diagnostics, up to the Sum Insured. Hospitalisation must start within the policy period.
+2.2 Pre-hospitalisation
+Medical expenses incurred up to 60 days before admission are covered provided they relate directly to the hospitalised illness and the in-patient claim is admissible.
+2.3 Post-hospitalisation
+Medical expenses incurred up to 90 days after discharge are covered provided they relate directly to the same hospitalisation.
+2.4 Day Care Procedures
+All listed Day Care Procedures are covered up to the Sum Insured even when hospitalisation is shorter than 24 hours.
+2.5 Ambulance
+Emergency road ambulance charges to the nearest hospital are covered up to Rs 3500 per hospitalisation.
+2.6 Modern Treatments and Robotic Surgery
+Modern Treatments, including robotic-assisted surgery and immunotherapy, are covered up to 50% of the Sum Insured per policy year when certified as medically necessary.
+2.7 Organ Donor Expenses
+Medical expenses for harvesting an organ from a compatible donor for the insured person's transplant are covered up to the Sum Insured, excluding donor screening and post-harvest complications.
+2.8 AYUSH Treatment
+In-patient hospitalisation under Ayurveda, Yoga, Unani, Siddha, or Homeopathy in a government-recognised AYUSH hospital is covered up to the Sum Insured.
+2.9 Domiciliary Hospitalisation
+Medical treatment taken at home for more than 3 consecutive days is covered when the patient cannot be moved to a hospital or no hospital bed is available, up to 20% of the Sum Insured.
+#PAGE 3
+SECTION 3: Waiting Periods
+3.1 Initial Waiting Period
+Claims for illness arising during the first 30 days from the policy start date are not payable. This waiting period does not apply to accidental injury.
+3.2 Pre-Existing Disease Waiting Period
+Pre-Existing Diseases and their direct complications are covered only after 36 months of continuous coverage from the first policy start date.
+3.3 Specific Disease Waiting Period
+Treatment for cataract, hernia, hysterectomy, joint replacement, kidney stones and gallstones is covered only after 24 months of continuous coverage.
+#PAGE 4
+SECTION 4: Limits and Co-payment
+4.1 Room Rent Limit
+Room rent is limited to 1% of the Sum Insured per day for standard rooms, or 2% of the Sum Insured per day for ICU. If a room above the eligible limit is chosen, associated medical expenses are reduced proportionately.
+4.2 Co-payment
+Insured persons aged 60 years or above bear 10% of every admissible claim as mandatory co-payment.
+4.3 Sum Insured Cap
+Total payable across all admissible claims in a policy year cannot exceed the Sum Insured.
+#PAGE 5
+SECTION 5: Exclusions
+5.1 Cosmetic Treatment
+Cosmetic or aesthetic surgery, including rhinoplasty, liposuction, and hair transplant, is excluded unless medically required to reconstruct injury caused by an accident.
+5.2 Dental Treatment
+Dental treatment, dentures, implants, and orthodontic procedures are excluded unless resulting from an accidental injury requiring in-patient hospitalisation.
+5.3 Infertility and Assisted Reproduction
+Infertility investigations, IVF, IUI, surrogacy, and assisted reproductive treatments are excluded.
+5.4 Obesity and Weight Control
+Bariatric surgery and weight-control treatments are excluded unless medically necessary for morbid obesity with BMI above 40 and documented comorbidities.
+5.5 Experimental Treatment
+Unproven, experimental, or investigational therapies not recognised by established medical practice are excluded.
+5.6 Self-inflicted Injury and Substance Abuse
+Intentional self-injury, suicide attempts, and treatment arising from alcohol or illicit substance abuse are excluded.
+5.7 Spectacles and Hearing Aids
+Spectacles, contact lenses, hearing aids, and external prosthetic devices are excluded unless surgically implanted during covered hospitalisation.
+5.8 Maternity and Newborn Expenses
+Maternity, childbirth, pregnancy termination, and newborn care expenses are excluded under this policy plan.
+5.9 Non-Medical Consumables
+Non-medical items, toiletries, administrative admission charges, and non-payable consumables listed in the schedule are excluded.
+5.10 Adventure and Hazardous Sports
+Injuries resulting from participation in professional sports, mountaineering, paragliding, scuba diving, or motor racing are excluded.
+#PAGE 6
+SECTION 6: Claims Procedure
+6.1 Intimation
+Planned hospitalisation must be intimated at least 48 hours prior to admission, and emergency hospitalisation within 24 hours of admission.
+6.2 Documents
+The completed claim form, discharge summary, itemised hospital bill, payment receipts, and diagnostic investigation reports are required for reimbursement.

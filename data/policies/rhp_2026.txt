@@ -1,0 +1,60 @@
+#POLICY: RHP-2026
+#VERSION: 1.0
+#PAGE 1
+SECTION 1: Definitions
+1.1 Hospital
+A Hospital means an institution with at least 10 in-patient beds that has qualified nursing staff and medical practitioners in attendance round the clock.
+1.2 Pre-Existing Disease
+Pre-Existing Disease means any condition, ailment or injury that was diagnosed or treated within 48 months before the first policy start date.
+1.3 Day Care Procedure
+Day Care Procedure means a treatment listed in the policy schedule that needs less than 24 hours of hospitalisation because of technological advancement.
+#PAGE 2
+SECTION 2: Coverage
+2.1 In-patient Hospitalisation
+We cover medically necessary in-patient hospitalisation of more than 24 hours, including room rent, nursing, ICU, surgeon fees, medicines and diagnostics, up to the Sum Insured. Hospitalisation must start within the policy period.
+2.2 Pre-hospitalisation
+Medical expenses incurred up to 30 days before admission are covered if they relate to the same illness.
+2.3 Post-hospitalisation
+Medical expenses incurred up to 60 days after discharge are covered if they relate to the same illness.
+2.4 Day Care Procedures
+Day Care Procedures are covered up to the Sum Insured even when hospitalisation is shorter than 24 hours.
+2.5 Ambulance
+Road ambulance charges are covered up to Rs 2000 per hospitalisation.
+#PAGE 3
+SECTION 3: Waiting Periods
+3.1 Initial Waiting Period
+Claims for illness arising in the first 30 days of the policy are not payable. This waiting period does not apply to accidental injury.
+3.2 Pre-Existing Disease Waiting Period
+Pre-Existing Diseases are covered only after 36 months of continuous coverage from the first policy start date.
+3.3 Specific Disease Waiting Period
+Treatment for cataract, hernia, hysterectomy, joint replacement, kidney stones and gallstones is covered only after 24 months of continuous coverage.
+#PAGE 4
+SECTION 4: Limits and Co-payment
+4.1 Room Rent Limit
+Room rent is limited to 1% of the Sum Insured per day. If a higher room is chosen, all associated medical expenses are reduced in the same proportion.
+4.2 Co-payment
+Insured persons aged 60 years or above bear 10% of every admissible claim as co-payment.
+4.3 Sum Insured Cap
+Total payable across all claims in a policy year cannot exceed the Sum Insured.
+#PAGE 5
+SECTION 5: Exclusions
+5.1 Cosmetic Treatment
+Cosmetic or aesthetic treatment, including rhinoplasty and liposuction, is not covered unless it is required to treat an injury from an accident.
+5.2 Dental Treatment
+Dental treatment is excluded unless it arises from accidental injury and needs hospitalisation.
+5.3 Infertility
+Infertility, assisted reproduction, IVF and related treatment are excluded.
+5.4 Obesity and Weight Control
+Bariatric surgery and weight-loss treatment are excluded unless medically necessary and BMI is above 40.
+5.5 Experimental Treatment
+Unproven, experimental or investigational treatment that is not recognised by established medical practice is excluded.
+5.6 Self-inflicted Injury and Substance Abuse
+Injury caused intentionally to oneself, and treatment for alcohol or drug abuse, is excluded.
+5.7 Spectacles and Hearing Aids
+Spectacles, contact lenses and hearing aids are excluded.
+#PAGE 6
+SECTION 6: Claims Procedure
+6.1 Intimation
+Planned hospitalisation must be intimated at least 48 hours before admission, and emergency hospitalisation within 24 hours after admission.
+6.2 Documents
+The claim form, discharge summary, itemised bill and investigation reports are required for reimbursement.
